@@ -1,0 +1,17 @@
+streamlit
+streamlit-autorefresh
+pandas
+numpy
+matplotlib
+plotly
+pydeck
+requests
+python-dotenv
+joblib
+scikit-learn
+xgboost
+openai
+reportlab
+geopandas
+pyogrio
+shapely
